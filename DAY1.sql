@@ -35,3 +35,4 @@
 -- SELECT * FROM students WHERE city NOT IN('Pune','Delhi')
 -- SELECT * FROM students WHERE age BETWEEN 15 AND 16
 SELECT * FROM students;
+Output:
